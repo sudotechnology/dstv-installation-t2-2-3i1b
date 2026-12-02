@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sudotechnology.github.io/dstv-installation-t2-2-3i1b/sitemap.xml
